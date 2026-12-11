@@ -2,7 +2,8 @@ package examples;
 
 import java.io.File;
 
-public class StudentData {
+public class userData {
+
     private String firstName,
             lastName,
             email,
@@ -18,59 +19,59 @@ public class StudentData {
             state,
             city;
 
-    public StudentData withFirstname(String firstname){
+    public userData withFirstname(String firstname){
         this.firstName = firstname;
         return this;
     }
-    public StudentData withLastName(String lastName){
+    public userData withLastName(String lastName){
         this.lastName = lastName;
         return this;
     }
-    public StudentData withEmail(String email){
+    public userData withEmail(String email){
         this.email = email;
         return this;
     }
-    public StudentData withGenders(String genders){
+    public userData withGenders(String genders){
         this.gender = genders;
         return this;
     }
-    public StudentData withNumberPhone(String numberPhone){
+    public userData withNumberPhone(String numberPhone){
         this.phone = numberPhone;
         return this;
     }
-    public StudentData withBirtDay(String birtDay){
+    public userData withBirtDay(String birtDay){
         this.birtDay = birtDay;
         return this;
     }
-    public StudentData withBirtMonth(String birtMonth){
+    public userData withBirtMonth(String birtMonth){
         this.birtMonth = birtMonth;
         return this;
     }
-    public StudentData withBirtYear(String birtYear){
+    public userData withBirtYear(String birtYear){
         this.birtYear = birtYear;
         return this;
     }
-    public StudentData withSubject(String subject){
+    public userData withSubject(String subject){
         this.subject = subject;
         return this;
     }
-    public StudentData withHobby(String hobby){
+    public userData withHobby(String hobby){
         this.hobby = hobby;
         return this;
     }
-    public StudentData withPhoto(String photo){
+    public userData withPhoto(String photo){
         this.photo = photo;
         return this;
     }
-    public StudentData withCurrAddress(String currAddress){
+    public userData withCurrAddress(String currAddress){
         this.currAddress = currAddress;
         return this;
     }
-    public StudentData withAddressState(String state){
+    public userData withAddressState(String state){
         this.state = state;
         return this;
     }
-    public StudentData withAddressCity(String city){
+    public userData withAddressCity(String city){
         this.city = city;
         return this;
     }

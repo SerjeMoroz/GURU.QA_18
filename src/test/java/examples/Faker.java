@@ -62,8 +62,13 @@ public class Faker {
         return faker.options().option("NCR", "Uttar Pradesh", "Haryana", "Rajasthan");
     }
 
-    public static String userCity() {
-        return faker.options().option("Delfi", "Gurgaon", "Noida", "Agra", "Lucknow", "Merrut", "Karnal", "Papinat", "Jaipur", "Jaiselmer");
+    public static String userCity(String state) {
+        return switch (state) {
+            case "NCR" -> faker.options().option("Delhi", "Gurgaon", "Noida");
+            case "Uttar Pradesh" -> faker.options().option("Agra", "Lucknow", "Merrut");
+            case "Haryana" -> faker.options().option("Karnal", "Panipat");
+            case "Rajasthan" -> faker.options().option("Jaipur", "Jaiselmer");
+            default -> throw new IllegalArgumentException("Unknown state: " + state);
+        };
     }
-
 }

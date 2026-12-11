@@ -34,9 +34,9 @@ public class BaseTest {
             ));
             Configuration.browserCapabilities = options;
 
-            Configuration.remote = "https://qa_engineer:-aAb_-4gs53FD@selenoid.qa.guru/wd/hub";
+//            Configuration.remote = "https://qa_engineer:-aAb_-4gs53FD@selenoid.qa.guru/wd/hub";
             Configuration.browser = System.getProperty("browser", "chrome");
-            Configuration.browserVersion = System.getProperty("version", "154");
+//            Configuration.browserVersion = System.getProperty("version", "154");
             Configuration.browserSize = System.getProperty("size", "1920x1080");
 // Configuration.baseUrl = "https://demoqa.com/";
             Configuration.fastSetValue = false;

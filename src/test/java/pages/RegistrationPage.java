@@ -71,10 +71,13 @@ public class RegistrationPage {
     public void setAddress(String address, String state, String userCity) {
         addressInput.setValue(address);
         stateModal.scrollTo().click();
-        State.click();
+        $(byText(state)).click();
         city.click();
-        stateCity.click();
-        submitButton.click();
+        $(byText(userCity)).click();
+    }
+
+    public void submitForm() {
+    submitButton.click();
     }
 
     public void registrationResultModalAppears() {
